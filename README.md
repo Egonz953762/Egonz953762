@@ -31,4 +31,4 @@ ___
 &nbsp;
 ___
 ### <ins>Email:</ins>
-#### 📫 You can reach me through email if you have any questions or requests, my email is edug2005@gmail.com.
+#### 📫 You can reach me through email if you have any questions or requests, my email is edug1724@gmail.com.
